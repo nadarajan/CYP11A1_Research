@@ -60,6 +60,8 @@ DataFiles/
   CYP11A1_ASR_ancestors.fasta         reconstructed ancestral sequences
   CYP11A1_ASR_candidate_residues.csv  candidate function-switching residues
   CYP11A1_ASR_report.pdf              1-page ancestral-reconstruction report
+  CYP11A1_reaction_and_enzyme_family.pdf   background note: P450 reaction, CYP11A1
+                                      mechanism, the sterol-hydroxylase family, refs
 ```
 
 Open `DataFiles/CYP11A1_family_tree.html` in any web browser to explore the tree
@@ -83,4 +85,4 @@ Boverio, A., Jamil, N., Mannucci, B., Mascotti, M. L., Fraaije, M. W. & Mattevi,
 Nature Communications 15, 4158 (2024). https://doi.org/10.1038/s41467-024-48410-1
 
 ---
-*Student project — analyses are exploratory and intended for learning/presentation.*
+
